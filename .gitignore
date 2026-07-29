@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Environment variables (never commit real credentials)
+.env
+*.env.local
+
+# Postgres dumps / backups
+*.dump
+*.backup
+*.sql.gz
+
+# Logs
+*.log
